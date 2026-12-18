@@ -1,0 +1,74 @@
+[
+  {
+    "slug": "01-protein-bars",
+    "cat": "Protein bars",
+    "headline": [
+      "Big on Taste.",
+      "Packed with Goodness."
+    ],
+    "desc": "18 g protein per 60 g bar",
+    "priceINR": 89,
+    "cta": "Shop protein bars",
+    "href": "/protein-bars"
+  },
+  {
+    "slug": "02-protein-wafers",
+    "cat": "Protein wafer bars",
+    "headline": [
+      "Crisp layers.",
+      "Fruity centres."
+    ],
+    "desc": "Strawberry Cream & Mango Cream",
+    "priceINR": 59,
+    "cta": "Shop wafers",
+    "href": "/protein-wafers"
+  },
+  {
+    "slug": "03-bini-hero",
+    "cat": "BiteCraft Bini",
+    "headline": [
+      "Little Bites.",
+      "Big Smiles."
+    ],
+    "desc": "5 g protein per 30 g pouch",
+    "priceINR": 25,
+    "cta": "Explore Bini",
+    "href": "/bini"
+  },
+  {
+    "slug": "04-indian-mithai",
+    "cat": "Indian desserts",
+    "headline": [
+      "Your favourite",
+      "mithai, reimagined."
+    ],
+    "desc": "Kesar Pista Kulfi & Gajar Ka Halwa",
+    "priceINR": 89,
+    "cta": "Explore mithai",
+    "href": "/collections/indian-mithai"
+  },
+  {
+    "slug": "05-bini-shapes",
+    "cat": "BiteCraft Bini",
+    "headline": [
+      "Stars, bones &",
+      "lightning bolts."
+    ],
+    "desc": "Five flavours. Five playful shapes.",
+    "priceINR": 25,
+    "cta": "Shop Bini",
+    "href": "/bini"
+  },
+  {
+    "slug": "06-value-pack",
+    "cat": "Bini value pack",
+    "headline": [
+      "Ten snacks.",
+      "One jungle maze."
+    ],
+    "desc": "Two of each flavour, with a game inside.",
+    "priceINR": null,
+    "cta": "Explore the box",
+    "href": "/products/bini-value-pack"
+  }
+]

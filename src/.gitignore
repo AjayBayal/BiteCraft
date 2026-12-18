@@ -1,0 +1,43 @@
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Frontend
+node_modules/
+dist/
+build/
+
+# Backend
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.sqlite3
+media/
+staticfiles/
+
+# Local files and credentials
+.local/
+admin-login.txt
+pg-check-password.txt
+
+# Development tools
+.vscode/
+.idea/
+
+# Testing
+test-results/
+playwright-report/
+screenshots/
+
+# Logs
+*.log
+
+# Deployment
+.vercel/
+.netlify/
+
+# System files
+.DS_Store
+Thumbs.db
