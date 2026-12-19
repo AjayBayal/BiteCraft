@@ -5,18 +5,20 @@
   "type": "module",
   "scripts": {
     "dev": "vite",
+    "strategy:catalogue": "node scripts/strategy-catalogue.mjs",
     "build": "tsc --noEmit && vite build",
     "preview": "vite preview",
     "test": "playwright test"
   },
   "dependencies": {
-    "@fontsource-variable/fredoka": "5.3.1",
     "@fontsource-variable/baloo-2": "5.3.1",
+    "@fontsource-variable/fredoka": "5.3.1",
     "@fontsource/poppins": "5.3.1",
     "lucide-react": "0.468.0",
     "react": "19.3.1",
     "react-dom": "19.3.1",
-    "react-router-dom": "7.18.7"
+    "react-router-dom": "7.18.7",
+    "recharts": "^3.11.3"
   },
   "devDependencies": {
     "@playwright/test": "1.66.1",

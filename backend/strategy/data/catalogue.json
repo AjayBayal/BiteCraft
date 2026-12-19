@@ -1,0 +1,1035 @@
+{
+  "products": [
+    {
+      "id": "biscoff-cheesecake",
+      "name": "Biscoff Cheesecake",
+      "kind": "bars",
+      "collection": "chocolate-dessert",
+      "profiles": [
+        "Caramel",
+        "Vanilla"
+      ],
+      "texture": "Chewy",
+      "description": "Caramelised biscuit flavour meets creamy cheesecake in a dessert-inspired protein bar.",
+      "features": [
+        "Caramelised biscuit notes",
+        "Cheesecake-inspired flavour"
+      ],
+      "slug": "biscoff-cheesecake",
+      "flavour": "Biscoff Cheesecake",
+      "type": "Protein Bar",
+      "brand": "BiteCraft",
+      "price": 89,
+      "mrp": 89,
+      "weight": 60,
+      "serving": 60,
+      "protein": 18,
+      "sugar": "Zero Added Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈30 g",
+          "serving": "18 g"
+        }
+      ],
+      "front": "/assets/products/biscoff-cheesecake/front.webp",
+      "styled": "/assets/products/biscoff-cheesecake/styled.webp",
+      "related": [
+        "salted-caramel-brownie",
+        "salted-caramel-lava",
+        "chocolate-vanilla",
+        "kesar-pista-kulfi"
+      ],
+      "keywords": [
+        "Biscoff Cheesecake",
+        "",
+        "Protein Bar",
+        "Adult Protein Bars",
+        "chocolate dessert",
+        "Caramel",
+        "Vanilla",
+        "Chewy",
+        "18 g",
+        "bitecraft"
+      ]
+    },
+    {
+      "id": "salted-caramel-brownie",
+      "name": "Salted Caramel Brownie",
+      "kind": "bars",
+      "collection": "chocolate-dessert",
+      "profiles": [
+        "Chocolate",
+        "Caramel"
+      ],
+      "texture": "Chewy",
+      "description": "A chocolate brownie-inspired bar with buttery caramel notes and a touch of salt.",
+      "features": [
+        "Brownie-inspired flavour",
+        "Salted caramel notes"
+      ],
+      "slug": "salted-caramel-brownie",
+      "flavour": "Salted Caramel Brownie",
+      "type": "Protein Bar",
+      "brand": "BiteCraft",
+      "price": 89,
+      "mrp": 89,
+      "weight": 60,
+      "serving": 60,
+      "protein": 18,
+      "sugar": "Zero Added Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈30 g",
+          "serving": "18 g"
+        }
+      ],
+      "front": "/assets/products/salted-caramel-brownie/front.webp",
+      "styled": "/assets/products/salted-caramel-brownie/styled.webp",
+      "related": [
+        "biscoff-cheesecake",
+        "salted-caramel-lava",
+        "pistachio-chocolate",
+        "chocolate-lava"
+      ],
+      "keywords": [
+        "Salted Caramel Brownie",
+        "",
+        "Protein Bar",
+        "Adult Protein Bars",
+        "chocolate dessert",
+        "Chocolate",
+        "Caramel",
+        "Chewy",
+        "18 g",
+        "bitecraft"
+      ]
+    },
+    {
+      "id": "kesar-pista-kulfi",
+      "name": "Kesar Pista Kulfi",
+      "kind": "bars",
+      "collection": "indian-mithai",
+      "profiles": [
+        "Indian Desserts",
+        "Nuts"
+      ],
+      "texture": "Chewy",
+      "description": "Inspired by creamy kulfi, with the familiar flavours of saffron and pistachio.",
+      "features": [
+        "Kulfi-inspired flavour",
+        "Saffron and pistachio notes"
+      ],
+      "slug": "kesar-pista-kulfi",
+      "flavour": "Kesar Pista Kulfi",
+      "type": "Protein Bar",
+      "brand": "BiteCraft",
+      "price": 89,
+      "mrp": 89,
+      "weight": 60,
+      "serving": 60,
+      "protein": 18,
+      "sugar": "Zero Added Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈30 g",
+          "serving": "18 g"
+        }
+      ],
+      "front": "/assets/products/kesar-pista-kulfi/front.webp",
+      "styled": "/assets/products/kesar-pista-kulfi/styled.webp",
+      "related": [
+        "gajar-ka-halwa",
+        "almond-cranberry",
+        "pistachio-chocolate",
+        "biscoff-cheesecake"
+      ],
+      "keywords": [
+        "Kesar Pista Kulfi",
+        "",
+        "Protein Bar",
+        "Adult Protein Bars",
+        "indian mithai",
+        "Indian Desserts",
+        "Nuts",
+        "Chewy",
+        "18 g",
+        "bitecraft"
+      ]
+    },
+    {
+      "id": "gajar-ka-halwa",
+      "name": "Gajar Ka Halwa",
+      "kind": "bars",
+      "collection": "indian-mithai",
+      "profiles": [
+        "Indian Desserts",
+        "Nuts"
+      ],
+      "texture": "Chewy",
+      "description": "The comforting taste of carrot halwa, with sweet spice notes in a portable bar.",
+      "features": [
+        "Indian mithai inspiration",
+        "Carrot and warm spice notes"
+      ],
+      "slug": "gajar-ka-halwa",
+      "flavour": "Gajar Ka Halwa",
+      "type": "Protein Bar",
+      "brand": "BiteCraft",
+      "price": 89,
+      "mrp": 89,
+      "weight": 60,
+      "serving": 60,
+      "protein": 18,
+      "sugar": "Zero Added Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈30 g",
+          "serving": "18 g"
+        }
+      ],
+      "front": "/assets/products/gajar-ka-halwa/front.webp",
+      "styled": "/assets/products/gajar-ka-halwa/styled.webp",
+      "related": [
+        "kesar-pista-kulfi",
+        "almond-cranberry",
+        "pistachio-chocolate",
+        "biscoff-cheesecake"
+      ],
+      "keywords": [
+        "Gajar Ka Halwa",
+        "",
+        "Protein Bar",
+        "Adult Protein Bars",
+        "indian mithai",
+        "Indian Desserts",
+        "Nuts",
+        "Chewy",
+        "18 g",
+        "bitecraft"
+      ]
+    },
+    {
+      "id": "almond-cranberry",
+      "name": "Almond Cranberry",
+      "kind": "bars",
+      "collection": "nut-crunch",
+      "profiles": [
+        "Nuts",
+        "Fruit"
+      ],
+      "texture": "Crunchy",
+      "description": "Toasty almond crunch meets the bright, tart flavour of cranberry.",
+      "features": [
+        "Toasty almond notes",
+        "Tart cranberry flavour"
+      ],
+      "slug": "almond-cranberry",
+      "flavour": "Almond Cranberry",
+      "type": "Protein Bar",
+      "brand": "BiteCraft",
+      "price": 89,
+      "mrp": 89,
+      "weight": 60,
+      "serving": 60,
+      "protein": 18,
+      "sugar": "Zero Added Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈30 g",
+          "serving": "18 g"
+        }
+      ],
+      "front": "/assets/products/almond-cranberry/front.webp",
+      "styled": "/assets/products/almond-cranberry/styled.webp",
+      "related": [
+        "pistachio-chocolate",
+        "kesar-pista-kulfi",
+        "gajar-ka-halwa",
+        "strawberry-chocolate"
+      ],
+      "keywords": [
+        "Almond Cranberry",
+        "",
+        "Protein Bar",
+        "Adult Protein Bars",
+        "nut crunch",
+        "Nuts",
+        "Fruit",
+        "Crunchy",
+        "18 g",
+        "bitecraft"
+      ]
+    },
+    {
+      "id": "pistachio-chocolate",
+      "name": "Pistachio Chocolate",
+      "kind": "bars",
+      "collection": "nut-crunch",
+      "profiles": [
+        "Chocolate",
+        "Nuts"
+      ],
+      "texture": "Crunchy",
+      "description": "A chocolate bar concept with roasted pistachio flavour and a nutty crunch.",
+      "features": [
+        "Pistachio crunch",
+        "Chocolate flavour"
+      ],
+      "slug": "pistachio-chocolate",
+      "flavour": "Pistachio Chocolate",
+      "type": "Protein Bar",
+      "brand": "BiteCraft",
+      "price": 89,
+      "mrp": 89,
+      "weight": 60,
+      "serving": 60,
+      "protein": 18,
+      "sugar": "Zero Added Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈30 g",
+          "serving": "18 g"
+        }
+      ],
+      "front": "/assets/products/pistachio-chocolate/front.webp",
+      "styled": "/assets/products/pistachio-chocolate/styled.webp",
+      "related": [
+        "almond-cranberry",
+        "salted-caramel-brownie",
+        "kesar-pista-kulfi",
+        "gajar-ka-halwa"
+      ],
+      "keywords": [
+        "Pistachio Chocolate",
+        "",
+        "Protein Bar",
+        "Adult Protein Bars",
+        "nut crunch",
+        "Chocolate",
+        "Nuts",
+        "Crunchy",
+        "18 g",
+        "bitecraft"
+      ]
+    },
+    {
+      "id": "chocolate-lava",
+      "name": "Chocolate Lava",
+      "kind": "bars",
+      "collection": "lava-fill",
+      "profiles": [
+        "Chocolate"
+      ],
+      "texture": "Filled",
+      "description": "A chocolate protein bar inspired by molten lava cake, with a soft chocolate-flavoured centre.",
+      "features": [
+        "Soft lava-style centre",
+        "Double chocolate taste"
+      ],
+      "slug": "chocolate-lava",
+      "flavour": "Chocolate Lava",
+      "type": "Protein Bar",
+      "brand": "BiteCraft",
+      "price": 89,
+      "mrp": 89,
+      "weight": 60,
+      "serving": 60,
+      "protein": 18,
+      "sugar": "Zero Added Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈30 g",
+          "serving": "18 g"
+        }
+      ],
+      "front": "/assets/products/chocolate-lava/front.webp",
+      "styled": "/assets/products/chocolate-lava/styled.webp",
+      "related": [
+        "salted-caramel-lava",
+        "salted-caramel-brownie",
+        "pistachio-chocolate",
+        "chocolate-vanilla"
+      ],
+      "keywords": [
+        "Chocolate Lava",
+        "",
+        "Protein Bar",
+        "Adult Protein Bars",
+        "lava fill",
+        "Chocolate",
+        "Filled",
+        "18 g",
+        "bitecraft"
+      ]
+    },
+    {
+      "id": "salted-caramel-lava",
+      "name": "Salted Caramel Lava",
+      "kind": "bars",
+      "collection": "lava-fill",
+      "profiles": [
+        "Chocolate",
+        "Caramel"
+      ],
+      "texture": "Filled",
+      "description": "Chocolate on the outside, a salted caramel-style centre inside.",
+      "features": [
+        "Lava-style centre",
+        "Sweet-salty caramel notes"
+      ],
+      "slug": "salted-caramel-lava",
+      "flavour": "Salted Caramel Lava",
+      "type": "Protein Bar",
+      "brand": "BiteCraft",
+      "price": 89,
+      "mrp": 89,
+      "weight": 60,
+      "serving": 60,
+      "protein": 18,
+      "sugar": "Zero Added Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈30 g",
+          "serving": "18 g"
+        }
+      ],
+      "front": "/assets/products/salted-caramel-lava/front.webp",
+      "styled": "/assets/products/salted-caramel-lava/styled.webp",
+      "related": [
+        "chocolate-lava",
+        "salted-caramel-brownie",
+        "biscoff-cheesecake",
+        "pistachio-chocolate"
+      ],
+      "keywords": [
+        "Salted Caramel Lava",
+        "",
+        "Protein Bar",
+        "Adult Protein Bars",
+        "lava fill",
+        "Chocolate",
+        "Caramel",
+        "Filled",
+        "18 g",
+        "bitecraft"
+      ]
+    },
+    {
+      "id": "chocolate-vanilla",
+      "name": "Chocolate-Vanilla",
+      "kind": "bars",
+      "collection": "marble",
+      "profiles": [
+        "Chocolate",
+        "Vanilla"
+      ],
+      "texture": "Chewy",
+      "description": "Chocolate and soft vanilla flavours swirled together in a marble-style bar.",
+      "features": [
+        "Two flavours in one bar",
+        "Marble-style swirl"
+      ],
+      "slug": "chocolate-vanilla",
+      "flavour": "Chocolate-Vanilla",
+      "type": "Protein Bar",
+      "brand": "BiteCraft",
+      "price": 89,
+      "mrp": 89,
+      "weight": 60,
+      "serving": 60,
+      "protein": 18,
+      "sugar": "Zero Added Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈30 g",
+          "serving": "18 g"
+        }
+      ],
+      "front": "/assets/products/chocolate-vanilla/front.webp",
+      "styled": "/assets/products/chocolate-vanilla/styled.webp",
+      "related": [
+        "strawberry-chocolate",
+        "biscoff-cheesecake",
+        "salted-caramel-brownie",
+        "pistachio-chocolate"
+      ],
+      "keywords": [
+        "Chocolate-Vanilla",
+        "",
+        "Protein Bar",
+        "Adult Protein Bars",
+        "marble",
+        "Chocolate",
+        "Vanilla",
+        "Chewy",
+        "18 g",
+        "bitecraft"
+      ]
+    },
+    {
+      "id": "strawberry-chocolate",
+      "name": "Strawberry-Chocolate",
+      "kind": "bars",
+      "collection": "marble",
+      "profiles": [
+        "Chocolate",
+        "Fruit"
+      ],
+      "texture": "Chewy",
+      "description": "Bright strawberry flavour swirled with chocolate in a marble-style protein bar.",
+      "features": [
+        "Strawberry and chocolate",
+        "Marble-style swirl"
+      ],
+      "slug": "strawberry-chocolate",
+      "flavour": "Strawberry-Chocolate",
+      "type": "Protein Bar",
+      "brand": "BiteCraft",
+      "price": 89,
+      "mrp": 89,
+      "weight": 60,
+      "serving": 60,
+      "protein": 18,
+      "sugar": "Zero Added Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈30 g",
+          "serving": "18 g"
+        }
+      ],
+      "front": "/assets/products/strawberry-chocolate/front.webp",
+      "styled": "/assets/products/strawberry-chocolate/styled.webp",
+      "related": [
+        "chocolate-vanilla",
+        "salted-caramel-brownie",
+        "almond-cranberry",
+        "pistachio-chocolate"
+      ],
+      "keywords": [
+        "Strawberry-Chocolate",
+        "",
+        "Protein Bar",
+        "Adult Protein Bars",
+        "marble",
+        "Chocolate",
+        "Fruit",
+        "Chewy",
+        "18 g",
+        "bitecraft"
+      ]
+    },
+    {
+      "id": "strawberry-cream",
+      "name": "Strawberry Cream",
+      "kind": "wafers",
+      "collection": "fruit-wafer",
+      "profiles": [
+        "Fruit",
+        "Vanilla"
+      ],
+      "texture": "Crunchy",
+      "description": "Crispy wafer layers with a strawberry cream-flavoured centre.",
+      "features": [
+        "Crispy wafer layers",
+        "Strawberry cream flavour"
+      ],
+      "slug": "strawberry-cream",
+      "flavour": "Strawberry Cream",
+      "type": "Protein Wafer Bar",
+      "brand": "BiteCraft",
+      "price": 59,
+      "mrp": 59,
+      "weight": 45,
+      "serving": 45,
+      "protein": 12,
+      "sugar": "Zero Added Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈26.7 g",
+          "serving": "12 g"
+        }
+      ],
+      "front": "/assets/products/strawberry-cream/front.webp",
+      "styled": "/assets/products/strawberry-cream/styled.webp",
+      "related": [
+        "mango-cream",
+        "vitapop",
+        "bini-value-pack",
+        "biscoff-cheesecake"
+      ],
+      "keywords": [
+        "Strawberry Cream",
+        "",
+        "Protein Wafer Bar",
+        "Protein Wafer Bars",
+        "fruit wafer",
+        "Fruit",
+        "Vanilla",
+        "Crunchy",
+        "12 g",
+        "bitecraft"
+      ]
+    },
+    {
+      "id": "mango-cream",
+      "name": "Mango Cream",
+      "kind": "wafers",
+      "collection": "fruit-wafer",
+      "profiles": [
+        "Fruit"
+      ],
+      "texture": "Crunchy",
+      "description": "Crispy wafer layers with a sweet, tropical mango cream-style centre.",
+      "features": [
+        "Crispy wafer layers",
+        "Tropical mango flavour"
+      ],
+      "slug": "mango-cream",
+      "flavour": "Mango Cream",
+      "type": "Protein Wafer Bar",
+      "brand": "BiteCraft",
+      "price": 59,
+      "mrp": 59,
+      "weight": 45,
+      "serving": 45,
+      "protein": 12,
+      "sugar": "Zero Added Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈26.7 g",
+          "serving": "12 g"
+        }
+      ],
+      "front": "/assets/products/mango-cream/front.webp",
+      "styled": "/assets/products/mango-cream/styled.webp",
+      "related": [
+        "strawberry-cream",
+        "almond-cranberry",
+        "strawberry-chocolate",
+        "chocozoo"
+      ],
+      "keywords": [
+        "Mango Cream",
+        "",
+        "Protein Wafer Bar",
+        "Protein Wafer Bars",
+        "fruit wafer",
+        "Fruit",
+        "Crunchy",
+        "12 g",
+        "bitecraft"
+      ]
+    },
+    {
+      "id": "chocozoo",
+      "name": "ChocoZoo",
+      "kind": "kids",
+      "collection": "bitecraft-bini",
+      "flavour": "Chocolate Banana",
+      "profiles": [
+        "Chocolate",
+        "Fruit"
+      ],
+      "texture": "Shaped",
+      "description": "A bear-shaped chocolate banana snack in a sunny yellow pouch.",
+      "features": [
+        "Animal-shaped bite",
+        "One piece per pouch"
+      ],
+      "slug": "chocozoo",
+      "type": "Kids Protein Snack",
+      "brand": "BiteCraft Bini",
+      "price": 25,
+      "mrp": 25,
+      "weight": 30,
+      "serving": 30,
+      "protein": 5,
+      "sugar": "Low Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈16.7 g",
+          "serving": "5 g"
+        }
+      ],
+      "front": "/assets/products/chocozoo/front.webp",
+      "styled": "/assets/products/chocozoo/styled.webp",
+      "related": [
+        "dinomunch",
+        "bonebuddy",
+        "vitapop",
+        "powermix"
+      ],
+      "keywords": [
+        "ChocoZoo",
+        "Chocolate Banana",
+        "Kids Protein Snack",
+        "Kids Protein Snacks",
+        "bitecraft bini",
+        "Chocolate",
+        "Fruit",
+        "Shaped",
+        "5 g",
+        "bini kids children"
+      ]
+    },
+    {
+      "id": "dinomunch",
+      "name": "DinoMunch",
+      "kind": "kids",
+      "collection": "bitecraft-bini",
+      "flavour": "Chocolate Crunch",
+      "profiles": [
+        "Chocolate"
+      ],
+      "texture": "Crunchy",
+      "description": "A crunchy chocolate dinosaur in a bright green pouch.",
+      "features": [
+        "Dinosaur shape",
+        "One piece per pouch"
+      ],
+      "slug": "dinomunch",
+      "type": "Kids Protein Snack",
+      "brand": "BiteCraft Bini",
+      "price": 25,
+      "mrp": 25,
+      "weight": 30,
+      "serving": 30,
+      "protein": 5,
+      "sugar": "Low Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈16.7 g",
+          "serving": "5 g"
+        }
+      ],
+      "front": "/assets/products/dinomunch/front.webp",
+      "styled": "/assets/products/dinomunch/styled.webp",
+      "related": [
+        "chocozoo",
+        "bonebuddy",
+        "powermix",
+        "vitapop"
+      ],
+      "keywords": [
+        "DinoMunch",
+        "Chocolate Crunch",
+        "Kids Protein Snack",
+        "Kids Protein Snacks",
+        "bitecraft bini",
+        "Chocolate",
+        "Crunchy",
+        "5 g",
+        "bini kids children"
+      ]
+    },
+    {
+      "id": "bonebuddy",
+      "name": "BoneBuddy",
+      "kind": "kids",
+      "collection": "bitecraft-bini",
+      "flavour": "Chocolate Milk",
+      "profiles": [
+        "Chocolate"
+      ],
+      "texture": "Shaped",
+      "description": "A bone-shaped chocolate milk-flavoured snack in a sky-blue pouch. The concept includes added calcium.",
+      "features": [
+        "Bone shape",
+        "One piece per pouch"
+      ],
+      "slug": "bonebuddy",
+      "type": "Kids Protein Snack",
+      "brand": "BiteCraft Bini",
+      "price": 25,
+      "mrp": 25,
+      "weight": 30,
+      "serving": 30,
+      "protein": 5,
+      "sugar": "Low Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈16.7 g",
+          "serving": "5 g"
+        }
+      ],
+      "front": "/assets/products/bonebuddy/front.webp",
+      "styled": "/assets/products/bonebuddy/styled.webp",
+      "related": [
+        "chocozoo",
+        "dinomunch",
+        "powermix",
+        "vitapop"
+      ],
+      "keywords": [
+        "BoneBuddy",
+        "Chocolate Milk",
+        "Kids Protein Snack",
+        "Kids Protein Snacks",
+        "bitecraft bini",
+        "Chocolate",
+        "Shaped",
+        "5 g",
+        "bini kids children"
+      ]
+    },
+    {
+      "id": "vitapop",
+      "name": "VitaPop",
+      "kind": "kids",
+      "collection": "bitecraft-bini",
+      "flavour": "Strawberry Vanilla",
+      "profiles": [
+        "Fruit",
+        "Vanilla"
+      ],
+      "texture": "Shaped",
+      "description": "A star-shaped strawberry vanilla snack in a pink pouch. The concept includes selected added vitamins.",
+      "features": [
+        "Star shape",
+        "One piece per pouch"
+      ],
+      "slug": "vitapop",
+      "type": "Kids Protein Snack",
+      "brand": "BiteCraft Bini",
+      "price": 25,
+      "mrp": 25,
+      "weight": 30,
+      "serving": 30,
+      "protein": 5,
+      "sugar": "Low Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈16.7 g",
+          "serving": "5 g"
+        }
+      ],
+      "front": "/assets/products/vitapop/front.webp",
+      "styled": "/assets/products/vitapop/styled.webp",
+      "related": [
+        "chocozoo",
+        "dinomunch",
+        "bonebuddy",
+        "powermix"
+      ],
+      "keywords": [
+        "VitaPop",
+        "Strawberry Vanilla",
+        "Kids Protein Snack",
+        "Kids Protein Snacks",
+        "bitecraft bini",
+        "Fruit",
+        "Vanilla",
+        "Shaped",
+        "5 g",
+        "bini kids children"
+      ]
+    },
+    {
+      "id": "powermix",
+      "name": "PowerMix",
+      "kind": "kids",
+      "collection": "bitecraft-bini",
+      "flavour": "Chocolate Peanut Butter",
+      "profiles": [
+        "Chocolate",
+        "Nuts"
+      ],
+      "texture": "Shaped",
+      "description": "A chocolate peanut butter lightning bolt in a purple pouch. The concept includes selected vitamins and minerals.",
+      "features": [
+        "Lightning bolt shape",
+        "One piece per pouch"
+      ],
+      "slug": "powermix",
+      "type": "Kids Protein Snack",
+      "brand": "BiteCraft Bini",
+      "price": 25,
+      "mrp": 25,
+      "weight": 30,
+      "serving": 30,
+      "protein": 5,
+      "sugar": "Low Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈16.7 g",
+          "serving": "5 g"
+        }
+      ],
+      "front": "/assets/products/powermix/front.webp",
+      "styled": "/assets/products/powermix/styled.webp",
+      "related": [
+        "chocozoo",
+        "dinomunch",
+        "bonebuddy",
+        "vitapop"
+      ],
+      "keywords": [
+        "PowerMix",
+        "Chocolate Peanut Butter",
+        "Kids Protein Snack",
+        "Kids Protein Snacks",
+        "bitecraft bini",
+        "Chocolate",
+        "Nuts",
+        "Shaped",
+        "5 g",
+        "bini kids children"
+      ]
+    },
+    {
+      "id": "bini-value-pack",
+      "name": "BiteCraft Bini Assorted Value Pack",
+      "kind": "packs",
+      "collection": "bitecraft-bini",
+      "flavour": "Five assorted flavours",
+      "profiles": [
+        "Chocolate",
+        "Fruit",
+        "Nuts",
+        "Vanilla"
+      ],
+      "texture": "Shaped",
+      "description": "Ten individually wrapped Bini snacks, with two of each of the five flavours and a printed Bini Jungle Maze game inside the box.",
+      "features": [
+        "10 × 30 g pouches",
+        "Two of each flavour",
+        "Printed Bini Jungle Maze",
+        "50 g protein across all 10 pouches"
+      ],
+      "slug": "bini-value-pack",
+      "type": "Assorted Value Pack",
+      "brand": "BiteCraft Bini",
+      "price": 199,
+      "mrp": 250,
+      "weight": 300,
+      "serving": 30,
+      "protein": 5,
+      "sugar": "Low Sugar",
+      "vegetarian": true,
+      "ingredients": null,
+      "allergens": null,
+      "storage": "Suggested storage for the concept: keep in a cool, dry place away from direct sunlight.",
+      "nutrition": [
+        {
+          "nutrient": "Protein (concept target)",
+          "hundred": "≈16.7 g",
+          "serving": "5 g"
+        }
+      ],
+      "front": "/assets/products/bini-value-pack/front.webp",
+      "styled": "/assets/products/bini-value-pack/styled.webp",
+      "related": [
+        "chocozoo",
+        "vitapop",
+        "powermix",
+        "dinomunch"
+      ],
+      "keywords": [
+        "BiteCraft Bini Assorted Value Pack",
+        "Five assorted flavours",
+        "Assorted Value Pack",
+        "Value Packs",
+        "bitecraft bini",
+        "Chocolate",
+        "Fruit",
+        "Nuts",
+        "Vanilla",
+        "Shaped",
+        "5 g",
+        "bini kids children"
+      ]
+    }
+  ],
+  "promotion": {
+    "code": "BITE10",
+    "discount": 0.1,
+    "minimum": 299,
+    "freeShipping": 499,
+    "shipping": 49
+  }
+}

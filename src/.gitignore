@@ -41,3 +41,6 @@ screenshots/
 # System files
 .DS_Store
 Thumbs.db
+
+# Private research datasets
+data/research/

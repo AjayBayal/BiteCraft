@@ -1,5 +1,24 @@
 # BiteCraft verification report
 
+## Strategy dashboard verification
+
+The production build and TypeScript checks passed, all 12 Django tests passed, and all 18 Playwright tests passed against the production preview with the local SQLite API. The strategy preview was also inspected at 1440 and 390 px. The seeded workbook imported 60 responses, and rerunning the seed recognized the duplicate workbook.
+
+From the repository root in Windows PowerShell, use your local SQLite database for the strategy preview and Django tests.
+
+```powershell
+$env:DJANGO_LOCAL_SQLITE = '1'
+.\.venv\Scripts\python.exe backend/manage.py check
+.\.venv\Scripts\python.exe backend/manage.py makemigrations --check --dry-run
+.\.venv\Scripts\python.exe backend/manage.py test storefront strategy
+npm.cmd run build
+npm.cmd test
+```
+
+The Django suite covers staff authorization and CSRF, idempotent research seeds, cross-dimensional account reconciliation, coupon and shipping thresholds, scenario isolation, survey parsing and exclusions, duplicate detection, and actuals and Excel/CSV/PDF exports.
+
+For the seeded Playwright smoke test, keep a populated, disposable Django database running and set `BITECRAFT_STRATEGY_TEST_EMAIL` and `BITECRAFT_STRATEGY_TEST_PASSWORD` in the test process from a private source. Set `BITECRAFT_API_URL` if Django is on a different port from 8001. The guest test runs independently, and the authenticated test skips when test credentials are absent. The authenticated flow covers every module, simulator changes and reset, report download, theme toggle, 390 px layout and presentation mode.
+
 ## Build and browser checks
 
 - TypeScript and the Vite production build completed successfully. The production files are in `dist/`.

@@ -35,7 +35,7 @@ AUTH_USER_MODEL = "storefront.User"
 INSTALLED_APPS = [
     "django.contrib.admin", "django.contrib.auth", "django.contrib.contenttypes",
     "django.contrib.sessions", "django.contrib.messages", "django.contrib.staticfiles",
-    "storefront",
+    "storefront", "strategy",
 ]
 MIDDLEWARE = [
     "django.middleware.security.SecurityMiddleware", "django.contrib.sessions.middleware.SessionMiddleware",
@@ -94,4 +94,5 @@ USE_TZ = True
 STATIC_URL = "/static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
+STRATEGY_FORECAST_START = os.environ.get("STRATEGY_FORECAST_START", "2027-01-01")
 

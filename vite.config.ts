@@ -10,5 +10,8 @@ export default defineConfig({
   plugins: [react(), tailwindcss()],
   server: { proxy },
   preview: { proxy },
+  build: {
+    rollupOptions: { output: { manualChunks: { 'strategy-charts': ['recharts'] } } },
+  },
 })
 

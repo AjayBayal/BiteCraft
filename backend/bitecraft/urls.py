@@ -1,9 +1,10 @@
 from django.contrib import admin
-from django.urls import path
+from django.urls import include, path
 
 from storefront import views
 
 urlpatterns = [
+    path("api/admin/strategy/", include("strategy.urls")),
     path("django-admin/", admin.site.urls),
     path("api/session/", views.session),
     path("api/auth/register/", views.register),

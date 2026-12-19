@@ -1,4 +1,5 @@
 import { useEffect, useState, type FormEvent } from 'react'
+import { Link, Navigate, useSearchParams } from 'react-router-dom'
 import { ArrowRight, LogOut, Pencil, Plus, Search, ShieldCheck } from 'lucide-react'
 import { byId, products } from '../data/catalogue'
 import { money } from '../data/pricing'
@@ -18,13 +19,16 @@ export function AdminPage() {
   usePageTitle('BiteCraft admin')
   const { status, user, refresh } = useAccount()
   const { submit, busy, feedback } = useAccountForm()
+  const [searchParams] = useSearchParams()
+  if (user?.isAdmin && searchParams.get('return') === 'strategy') return <Navigate to="/admin/strategy" replace />
   return <div className="wrap page">
     <PageHeading title={user?.isAdmin ? 'Product dashboard' : 'BiteCraft admin'} />
     {status === 'loading' ? <p role="status">Checking access…</p> : status === 'offline' ? <section className="surface max-w-xl">
       <h2 className="text-3xl!">Admin is temporarily unavailable</h2>
       <button type="button" className="button secondary mt-4" onClick={() => { void refresh() }}>Try again</button>
     </section> : user?.isAdmin ? <>
-      <div className="mb-5 flex justify-end">
+      <div className="mb-5 flex flex-wrap justify-end gap-3">
+        <Link className="button primary" to="/admin/strategy">Business strategy <ArrowRight size={17} /></Link>
         <button className="button secondary" type="button" disabled={busy} onClick={() => { void submit('auth/logout/') }}><LogOut size={17} /> Sign out</button>
       </div>
       <Feedback value={feedback} /><ListingDashboard />

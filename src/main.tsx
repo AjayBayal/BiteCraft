@@ -1,4 +1,4 @@
-import { StrictMode } from 'react'
+import { lazy, StrictMode, Suspense } from 'react'
 import { createRoot } from 'react-dom/client'
 import { BrowserRouter, Navigate, Route, Routes } from 'react-router-dom'
 import '@fontsource-variable/fredoka'
@@ -20,8 +20,11 @@ import { ShopProvider } from './store/shop'
 import { AccountProvider } from './store/account'
 import { CatalogueProvider } from './store/catalogue'
 
+const StrategyPage = lazy(() => import('./pages/strategy/StrategyPage'))
+
 createRoot(document.getElementById('root')!).render(
   <StrictMode><BrowserRouter><AccountProvider><CatalogueProvider><ShopProvider><Routes>
+    <Route path="admin/strategy" element={<Suspense fallback={<p role="status">Loading strategy workspace…</p>}><StrategyPage /></Suspense>} />
     <Route element={<Layout />}>
       <Route index element={<HomePage />} />
       <Route path="shop" element={<CataloguePage />} />
