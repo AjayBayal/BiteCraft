@@ -6,15 +6,15 @@
   "rewrites": [
     {
       "source": "/:path(api(?:/.*)?)",
-      "destination": "https://bitecraft-backend.example.invalid/:path"
+      "destination": "https://bitecraft-backend.vercel.app/:path"
     },
     {
       "source": "/:path(django-admin(?:/.*)?)",
-      "destination": "https://bitecraft-backend.example.invalid/:path"
+      "destination": "https://bitecraft-backend.vercel.app/:path"
     },
     {
       "source": "/:path(static(?:/.*)?)",
-      "destination": "https://bitecraft-backend.example.invalid/:path"
+      "destination": "https://bitecraft-backend.vercel.app/:path"
     },
     {
       "source": "/((?!(?:api|django-admin|static|assets)(?:/|$)).*)",
