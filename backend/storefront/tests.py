@@ -24,6 +24,49 @@ class StorefrontTests(TestCase):
             path, data=json.dumps(data or {}), content_type="application/json", HTTP_X_CSRFTOKEN=token,
         )
 
+    @override_settings(
+        ALLOWED_HOSTS=["api.bitecraft.test", "store.bitecraft.test"],
+        CSRF_TRUSTED_ORIGINS=["https://store.bitecraft.test"],
+        SECURE_PROXY_SSL_HEADER=("HTTP_X_FORWARDED_PROTO", "https"),
+        SECURE_SSL_REDIRECT=True,
+        SESSION_COOKIE_SECURE=True,
+        CSRF_COOKIE_SECURE=True,
+    )
+    def test_production_proxy_sign_in_and_admin_session(self):
+        host = "api.bitecraft.test"
+        origin = "https://store.bitecraft.test"
+        browser = Client(enforce_csrf_checks=True, headers={"host": host, "x-forwarded-proto": "https"})
+        session = browser.get("/api/session/")
+        self.assertEqual(session.status_code, 200)
+        self.assertTrue(session.cookies["csrftoken"]["secure"])
+        self.assertTrue(session.cookies["csrftoken"]["httponly"])
+        self.assertFalse(session.cookies["csrftoken"]["domain"])
+        token = session.json()["csrfToken"]
+        credentials = {"email": self.admin.email, "password": "Large-Orange-Example-87"}
+        payload = {"data": json.dumps(credentials), "content_type": "application/json"}
+        wrong_origin = browser.post(
+            "/api/admin/login/", **payload,
+            headers={"origin": "https://other.bitecraft.test", "x-csrftoken": token},
+        )
+        self.assertEqual(wrong_origin.status_code, 403)
+        no_token = browser.post("/api/admin/login/", **payload, headers={"origin": origin})
+        self.assertEqual(no_token.status_code, 403)
+        signed_in = browser.post(
+            "/api/admin/login/", **payload, headers={"origin": origin, "x-csrftoken": token},
+        )
+        self.assertEqual(signed_in.status_code, 200)
+        self.assertTrue(signed_in.json()["user"]["isAdmin"])
+        session_cookie = signed_in.cookies["sessionid"]
+        self.assertTrue(session_cookie["secure"])
+        self.assertTrue(session_cookie["httponly"])
+        self.assertEqual(session_cookie["samesite"], "Lax")
+        self.assertFalse(session_cookie["domain"])
+        self.assertEqual(browser.get("/api/admin/strategy/").status_code, 200)
+        self.assertEqual(browser.get("/django-admin/").status_code, 200)
+        insecure = Client(headers={"host": host}).get("/api/session/")
+        self.assertEqual(insecure.status_code, 301)
+        self.assertEqual(insecure["Location"], f"https://{host}/api/session/")
+
     def test_customer_registration_profile_password_and_logout(self):
         response = self.write("/api/auth/register/", {
             "name": "Shopper", "email": "Shopper@example.test", "phone": "09876 543210",

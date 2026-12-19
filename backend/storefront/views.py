@@ -1,6 +1,5 @@
 import json
 import re
-from pathlib import Path
 
 from django.conf import settings
 from django.contrib.auth import authenticate, login, logout, update_session_auth_hash
@@ -13,9 +12,9 @@ from django.middleware.csrf import get_token
 from django.views.decorators.cache import never_cache
 from django.views.decorators.http import require_GET, require_POST, require_http_methods
 
+from .catalogue import catalogue_snapshot
 from .models import Listing, Review, User
 
-PRODUCT_IMAGES = Path(__file__).resolve().parents[2] / "public" / "assets" / "products"
 SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 
 
@@ -217,9 +216,10 @@ def save_listing(data, slug=None):
     template = value(data, "template", 80)
     if not SLUG.fullmatch(slug) or not SLUG.fullmatch(template):
         raise ValidationError("Use lowercase letters, numbers and hyphens in product URLs.")
-    if not (PRODUCT_IMAGES / template / "front.webp").is_file():
+    template_slugs = {product["slug"] for product in catalogue_snapshot()["products"]}
+    if template not in template_slugs:
         raise ValidationError("Choose an existing product template.")
-    if (PRODUCT_IMAGES / slug / "front.webp").is_file() and slug != template:
+    if slug in template_slugs and slug != template:
         raise ValidationError("This URL already belongs to another BiteCraft product.")
     name = value(data, "name", 100)
     description = value(data, "description", 600)

@@ -1,0 +1,24 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "vite",
+  "buildCommand": "node scripts/vercel-backend-origin.mjs --check && npm run build",
+  "outputDirectory": "dist",
+  "rewrites": [
+    {
+      "source": "/:path(api(?:/.*)?)",
+      "destination": "https://bitecraft-backend.example.invalid/:path"
+    },
+    {
+      "source": "/:path(django-admin(?:/.*)?)",
+      "destination": "https://bitecraft-backend.example.invalid/:path"
+    },
+    {
+      "source": "/:path(static(?:/.*)?)",
+      "destination": "https://bitecraft-backend.example.invalid/:path"
+    },
+    {
+      "source": "/((?!(?:api|django-admin|static|assets)(?:/|$)).*)",
+      "destination": "/index.html"
+    }
+  ]
+}

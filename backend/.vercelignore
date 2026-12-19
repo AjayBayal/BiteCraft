@@ -1,0 +1,14 @@
+.env*
+.local/
+.venv/
+.vercel/
+admin-login.txt
+pg-check-password.txt
+*.sqlite3*
+*.pem
+*.key
+__pycache__/
+*.pyc
+staticfiles/
+media/
+data/research/

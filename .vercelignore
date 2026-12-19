@@ -1,0 +1,17 @@
+.env*
+.local/
+.venv/
+.vercel/
+admin-login.txt
+pg-check-password.txt
+*.sqlite3*
+*.pem
+*.key
+node_modules/
+dist/
+playwright-report/
+test-results/
+data/research/
+BiteCraft-Banners/
+BiteCraft-Website-Mockups/
+/backend/

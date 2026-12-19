@@ -6,28 +6,44 @@ from django.core.exceptions import ImproperlyConfigured
 from dotenv import load_dotenv
 
 BASE_DIR = Path(__file__).resolve().parent.parent
-load_dotenv(BASE_DIR / ".env")
+ON_VERCEL = os.environ.get("VERCEL") == "1"
+if not ON_VERCEL:
+    load_dotenv(BASE_DIR / ".env")
 
-DEBUG = os.environ.get("DJANGO_DEBUG", "1") == "1"
-SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY") or (
-    "django-insecure-bitecraft-local-preview" if DEBUG else ""
-)
-if not SECRET_KEY:
-    raise ImproperlyConfigured("Set DJANGO_SECRET_KEY outside local development.")
+DEBUG = not ON_VERCEL and os.environ.get("DJANGO_DEBUG", "1") == "1"
+SECRET_KEY = os.environ.get("DJANGO_SECRET_KEY", "")
+if not SECRET_KEY and DEBUG:
+    SECRET_KEY = "django-insecure-bitecraft-local-preview"
+if not DEBUG and (len(SECRET_KEY) < 50 or len(set(SECRET_KEY)) < 5 or SECRET_KEY.startswith("django-insecure-")):
+    raise ImproperlyConfigured("Set DJANGO_SECRET_KEY to a private, randomly generated key of at least 50 characters.")
 
 
 def env_list(name, default=""):
     return [value.strip() for value in os.environ.get(name, default).split(",") if value.strip()]
 
 
-ALLOWED_HOSTS = env_list("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1")
+ALLOWED_HOSTS = env_list("DJANGO_ALLOWED_HOSTS", "localhost,127.0.0.1" if DEBUG else "")
+if not DEBUG and (not ALLOWED_HOSTS or any(
+    host.startswith(".") or "*" in host or "/" in host or ":" in host for host in ALLOWED_HOSTS
+)):
+    raise ImproperlyConfigured("Set DJANGO_ALLOWED_HOSTS to the exact frontend and backend hostnames.")
 CSRF_TRUSTED_ORIGINS = env_list("DJANGO_CSRF_TRUSTED_ORIGINS")
+if not DEBUG:
+    for origin in CSRF_TRUSTED_ORIGINS:
+        parsed_origin = urlsplit(origin)
+        if (parsed_origin.scheme != "https" or not parsed_origin.hostname or "*" in parsed_origin.netloc
+                or parsed_origin.username is not None or parsed_origin.path or parsed_origin.query or parsed_origin.fragment):
+            raise ImproperlyConfigured("Use exact https:// origins in DJANGO_CSRF_TRUSTED_ORIGINS.")
 WHATSAPP_BUSINESS_NUMBER = os.environ.get("WHATSAPP_BUSINESS_NUMBER", "").strip()
+SECURE_PROXY_SSL_HEADER = ("HTTP_X_FORWARDED_PROTO", "https") if ON_VERCEL else None
 SESSION_COOKIE_SECURE = not DEBUG
 CSRF_COOKIE_SECURE = not DEBUG
 SESSION_COOKIE_HTTPONLY = True
 CSRF_COOKIE_HTTPONLY = True
+SESSION_COOKIE_SAMESITE = "Lax"
+CSRF_COOKIE_SAMESITE = "Lax"
 SECURE_SSL_REDIRECT = not DEBUG
+SECURE_HSTS_SECONDS = 31536000 if not DEBUG else 0
 
 ROOT_URLCONF = "bitecraft.urls"
 WSGI_APPLICATION = "bitecraft.wsgi.application"
@@ -73,7 +89,12 @@ def database_config():
     parameters = parse_qs(connection.query)
     options = {name: parameters[name][-1] for name in ("sslmode", "channel_binding", "sslrootcert") if name in parameters}
     options.setdefault("sslmode", "require")
+    if not DEBUG and options["sslmode"] not in {"require", "verify-ca", "verify-full"}:
+        raise ImproperlyConfigured("DATABASE_URL must require TLS in production.")
     options["connect_timeout"] = 8
+    pooled = connection.hostname.split(".", 1)[0].endswith("-pooler")
+    if pooled:
+        options["prepare_threshold"] = None
     return {
         "ENGINE": "django.db.backends.postgresql",
         "NAME": unquote(connection.path.lstrip("/")),
@@ -82,8 +103,8 @@ def database_config():
         "HOST": connection.hostname,
         "PORT": connection.port or 5432,
         "OPTIONS": options,
-        "CONN_MAX_AGE": 60,
-        "CONN_HEALTH_CHECKS": True,
+        "CONN_MAX_AGE": 0,
+        "DISABLE_SERVER_SIDE_CURSORS": pooled,
     }
 
 
@@ -93,6 +114,10 @@ TIME_ZONE = "Asia/Kolkata"
 USE_TZ = True
 STATIC_URL = "/static/"
 STATIC_ROOT = BASE_DIR / "staticfiles"
+# Strategy imports read the upload once and store the parsed rows in PostgreSQL.
+if ON_VERCEL:
+    FILE_UPLOAD_HANDLERS = ["django.core.files.uploadhandler.MemoryFileUploadHandler"]
+    FILE_UPLOAD_MAX_MEMORY_SIZE = 4_500_000
 DEFAULT_AUTO_FIELD = "django.db.models.BigAutoField"
 STRATEGY_FORECAST_START = os.environ.get("STRATEGY_FORECAST_START", "2027-01-01")
 

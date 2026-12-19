@@ -1,18 +1,9 @@
-import json
-from pathlib import Path
-
+from storefront.catalogue import catalogue_snapshot
 from storefront.models import Listing
-
-DATA = Path(__file__).parent / "data"
-
-
-def json_data(name):
-    with (DATA / (name + ".json")).open(encoding="utf-8") as stream:
-        return json.load(stream)
 
 
 def catalogue():
-    snapshot = json_data("catalogue")
+    snapshot = catalogue_snapshot()
     templates = {product["id"]: product for product in snapshot["products"]}
     products = dict(templates)
     for listing in Listing.objects.all():

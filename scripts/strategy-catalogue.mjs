@@ -10,8 +10,8 @@ const server = await createServer({
 try {
   const { products } = await server.ssrLoadModule('/src/data/catalogue.ts')
   const { promotion } = await server.ssrLoadModule('/src/data/pricing.ts')
-  await mkdir('backend/strategy/data', { recursive: true })
-  await writeFile('backend/strategy/data/catalogue.json', JSON.stringify({ products, promotion }, null, 2) + '\n')
+  await mkdir('backend/storefront/data', { recursive: true })
+  await writeFile('backend/storefront/data/catalogue.json', JSON.stringify({ products, promotion }, null, 2) + '\n')
   console.log('Refreshed the strategy catalogue from the storefront source.')
 } finally {
   await server.close()
